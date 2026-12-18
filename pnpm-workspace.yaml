@@ -1,0 +1,5 @@
+packages: ['.']
+# esbuild needs its install script. The two keys are the pnpm 10 and pnpm 11 names of the same setting.
+onlyBuiltDependencies: [esbuild]
+allowBuilds:
+  esbuild: true
