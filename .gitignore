@@ -7,3 +7,5 @@ amounts.json
 .cursor/
 .gemini/
 .opencode/
+
+.pnpm-store/
